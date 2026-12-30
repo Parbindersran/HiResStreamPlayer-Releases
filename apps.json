@@ -16,6 +16,16 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "1.5.1",
+          "buildVersion": "4",
+          "date": "2026-12-31",
+          "localizedDescription": "v1.5.1 (Build 4): Fixes live Telegram login state updates (QR approval & 2FA Cloud Password screen now appear immediately for both Phone+OTP and QR login), fixes OTP number-pad keyboard auto-focus & full-width tap target + Paste button, adds eye toggle & Go submit on 2FA password, adds Open in Telegram App button on QR screen, and adds mandatory Privacy Policy & I Agree consent sheet before sending OTP or showing QR code. Unofficial Telegram client.",
+          "downloadURL": "https://github.com/Parbindersran/HiResStreamPlayer-Releases/releases/download/v1.5.1/HiResStreamPlayer-v1.5.1.ipa",
+          "size": 22028861,
+          "sha256": "ebd6fce0cb98f19e5ec1b4810285f739f2526ab8632f571308246939cc37f3c3",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.5.0",
           "buildVersion": "3",
           "date": "2026-12-31",

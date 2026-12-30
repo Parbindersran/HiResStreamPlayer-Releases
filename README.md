@@ -28,7 +28,7 @@
 
 ---
 
-## ✨ Features (`v1.5.0` — Build `3`)
+## ✨ Features (`v1.5.1` — Build `4`)
 - **Live Telegram Login (TDLib 1.8.71):** Phone + 5-digit auto-submit OTP (`tg://` Open Telegram button, 60s resend, delivery hints), **QR Code Login**, 2FA Cloud Password, **~240 Country Codes**, plus Offline Preview Mode
 - **Online / Offline Toggle:** Top-right pill switches to minimal Offline Basic Mode hiding all cloud/network options
 - **Lossless Audio Streaming:** `FLAC`, `ALAC`, `WAV`, `MP3` with quality badges (`FLAC • 24-bit / 96 kHz`), DownMergr Pro Mini-Player swipes, Cover/Lyrics/Live Waveform switcher, Sleep Timer, Car Mode, Queue, Shuffle, Repeat & 5-Band EQ / DAC route readout
