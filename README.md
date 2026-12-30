@@ -28,13 +28,13 @@
 
 ---
 
-## ✨ Features (`v1.0.0`)
-- **Telegram Login (Phone + OTP + 2FA)** + Offline Preview Mode
-- **Lossless Audio Streaming:** `FLAC`, `ALAC`, `WAV`, `MP3` with live quality badges (`FLAC • 24-bit / 96 kHz`), background playback, lock-screen controls, Queue, Shuffle, Repeat, Lyrics & 5-Band EQ / DAC route readout
-- **4K Video Streaming:** `MP4`, `MKV` with fullscreen landscape toggle, ±10s double-tap skip, brightness/volume swipe gestures, subtitle picker, and resume-from-last-position
-- **Library Controls:** Scoped Search (`Title`, `Singer`, `Album`, `Year`, `Channel`, `Format`), 9 Sort options, `Albums` / `Singers` / `Favorites` views, and **Enable / Disable specific channels**
-- **Data Statistics & Downloads:** Wi-Fi vs Mobile data breakdown (`Day / Week / Month / Year`), Tracks Played / Downloaded counters, Offline Download Manager, and **Wi-Fi Only** toggle
-- **Customization:** **4 App Themes**, **Liquid Glass On/Off** toggle, **8 App Icons (4 Dark + 4 Simple)**, and **Face ID / Passcode App Lock**
+## ✨ Features (`v1.5.0` — Build `3`)
+- **Live Telegram Login (TDLib 1.8.71):** Phone + 5-digit auto-submit OTP (`tg://` Open Telegram button, 60s resend, delivery hints), **QR Code Login**, 2FA Cloud Password, **~240 Country Codes**, plus Offline Preview Mode
+- **Online / Offline Toggle:** Top-right pill switches to minimal Offline Basic Mode hiding all cloud/network options
+- **Lossless Audio Streaming:** `FLAC`, `ALAC`, `WAV`, `MP3` with quality badges (`FLAC • 24-bit / 96 kHz`), DownMergr Pro Mini-Player swipes, Cover/Lyrics/Live Waveform switcher, Sleep Timer, Car Mode, Queue, Shuffle, Repeat & 5-Band EQ / DAC route readout
+- **4K Video Streaming:** `MP4`, `MKV` with real **Picture-in-Picture (PiP)**, playback speed (`0.75×–2×`), fullscreen landscape toggle, ±10s double-tap skip, brightness/volume swipe gestures, subtitles, and resume confirmation alert
+- **Native Files & Folders + Library Controls:** Select folders from iOS Files (`Audio/` & `Video/` defaults + custom subfolders), compact Search/Sort/Grid/Channels toolbar, 9 Sort options, Custom Playlists, Duplicate & Broken Finder, and **Enable / Disable specific channels**
+- **Data Statistics & Customization:** Wi-Fi vs Mobile data breakdown (`Day / Week / Month / Year`), Offline Download Manager + Wi-Fi Only toggle, **OLED Black** + 4 App Themes, **6 Tab Bar Styles**, toggleable Colored Bottom Tabs, Liquid Glass On/Off, **8 App Icons (4 Dark + 4 Simple)**, **10 Languages** (incl. RTL Arabic), and Face ID App Lock
 - **App Store Grade Privacy & Legal:** 100% on-device, zero analytics, Terms, Privacy Policy, Copyright notice & in-app data/account deletion
 
 ---

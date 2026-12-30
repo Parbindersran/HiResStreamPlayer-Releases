@@ -16,6 +16,16 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "1.5.0",
+          "buildVersion": "3",
+          "date": "2026-12-31",
+          "localizedDescription": "v1.5.0 (Build 3): Working live Telegram TDLib 1.8.71 login (Phone + 5-digit OTP + QR Code + 2FA + ~240 country codes), top-right Online/Offline minimal mode toggle, native iOS Files folder picker (Audio/Video + custom folders), DownMergr Pro Mini-Player swipe actions, compact Search/Sort/Grid/Channels toolbar, Colored Bottom Tabs, 10 languages (with RTL Arabic), real Video PiP + speed (0.75x–2x) + resume alert, Cover/Lyrics/Waveform switcher, Sleep Timer, Car Mode, Custom Playlists, Duplicate Finder, OLED Black + 6 Tab Bar styles, and WhatsNew sheet. Unofficial Telegram client.",
+          "downloadURL": "https://github.com/Parbindersran/HiResStreamPlayer-Releases/releases/download/v1.5.0/HiResStreamPlayer-v1.5.0.ipa",
+          "size": 21994038,
+          "sha256": "01a2b11356d43df7bc78473c11db4e038df3d3286daea4b5295feda1cae49926",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.0.0",
           "buildVersion": "1",
           "date": "2026-12-30",
