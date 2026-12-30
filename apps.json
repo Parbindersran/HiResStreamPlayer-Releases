@@ -1,0 +1,35 @@
+{
+  "name": "HiRes Stream Player Source",
+  "identifier": "com.sran.hiresstreamplayer.source",
+  "subtitle": "Lossless FLAC/Hi-Res Audio & 4K Video Streaming Player (Unofficial Telegram Client)",
+  "website": "https://parbindersran.github.io/HiResStreamPlayer-Releases/",
+  "sourceURL": "https://raw.githubusercontent.com/Parbindersran/HiResStreamPlayer-Releases/main/apps.json",
+  "apps": [
+    {
+      "name": "HiRes Stream Player",
+      "bundleIdentifier": "com.sran.hiresstreamplayer",
+      "developerName": "Parbinder Singh Sran",
+      "subtitle": "Lossless FLAC/Hi-Res Audio & 4K Video Streaming Player",
+      "localizedDescription": "HiRes Stream Player is an unofficial Telegram client for lossless audio (FLAC, ALAC, WAV, MP3) and 4K video (MP4, MKV) streaming with Liquid Glass UI, 4 app themes, Liquid Glass On/Off toggle, 8 app icons (4 Dark + 4 Simple), scoped search & 9 sort options, per-channel enable/disable, Wi-Fi/Mobile data stats (Day/Week/Month/Year), offline download manager, Face ID lock, 5-band EQ/DAC route readout, lyrics, subtitles, and 100% on-device privacy. Not affiliated with Telegram FZ-LLC.",
+      "iconURL": "https://raw.githubusercontent.com/Parbindersran/HiResStreamPlayer-Releases/main/assets/app-icon.png",
+      "tintColor": "#0EA5E9",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1",
+          "date": "2026-12-30",
+          "localizedDescription": "v1.0.0 MVP: Telegram Login (Phone/OTP/2FA) + Offline Preview Mode, lossless FLAC/ALAC/WAV/MP3 & 4K MP4/MKV streaming, Now Playing & Mini-Player, Queue/Shuffle/Repeat, Scoped Search + 9 Sort options, Enable/Disable channels, 4 App Themes + Liquid Glass toggle, 8 App Icons (4 Dark + 4 Simple), Wi-Fi & Mobile Data Stats (Day/Week/Month/Year), Download Manager + Wi-Fi Only, Face ID lock, EQ/DAC info, Lyrics, Subtitles, Updates & Developer Info, and App Store-ready Legal & Privacy screens. Unofficial Telegram client.",
+          "downloadURL": "https://github.com/Parbindersran/HiResStreamPlayer-Releases/releases/download/v1.0.0/HiResStreamPlayer-v1.0.0.ipa",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSFaceIDUsageDescription": "Use Face ID to lock and protect your HiRes Stream Player library and Telegram session."
+        }
+      }
+    }
+  ]
+}

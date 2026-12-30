@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>HiRes Stream Player — FLAC &amp; 4K (iOS Unsigned IPA)</title>
+  <meta name="description" content="Official releases page for HiRes Stream Player by Parbinder Singh Sran (@Parbindersran). Unsigned IPA for TrollStore, AltStore & SideStore." />
+  <style>
+    :root { --bg:#070b14; --card:rgba(255,255,255,0.06); --border:rgba(255,255,255,0.12); --text:#f1f5f9; --muted:#94a3b8; --accent:#0ea5e9; --green:#10b981; --amber:#f59e0b; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text",system-ui,sans-serif; color:var(--text); background:radial-gradient(900px 500px at 15% -10%, rgba(14,165,233,0.24), transparent 60%), radial-gradient(700px 450px at 85% 0%, rgba(16,185,129,0.18), transparent 55%), var(--bg); line-height:1.6; }
+    .wrap { max-width:960px; margin:0 auto; padding:36px 20px 72px; }
+    .topbar { display:flex; justify-content:space-between; align-items:center; gap:14px; flex-wrap:wrap; margin-bottom:24px; }
+    .topbar a { color:var(--muted); text-decoration:none; font-size:14px; }
+    .topbar a:hover { color:var(--text); }
+    .hero { background:var(--card); border:1px solid var(--border); border-radius:26px; padding:28px; backdrop-filter:blur(18px); display:flex; flex-wrap:wrap; gap:20px; align-items:center; }
+    .hero img { width:92px; height:92px; border-radius:22px; box-shadow:0 14px 30px rgba(0,0,0,0.45); }
+    .hero h1 { margin:0 0 6px; font-size:clamp(26px,4vw,34px); }
+    .hero p { margin:0 0 14px; color:var(--muted); max-width:600px; }
+    .actions { display:flex; flex-wrap:wrap; gap:10px; }
+    .btn { display:inline-flex; align-items:center; gap:8px; padding:11px 16px; border-radius:13px; font-weight:600; font-size:13.5px; text-decoration:none; border:1px solid var(--border); }
+    .btn-primary { background:linear-gradient(135deg,#0ea5e9,#0284c7); color:#fff; border-color:transparent; }
+    .btn-green { background:linear-gradient(135deg,#10b981,#059669); color:#fff; border-color:transparent; }
+    .btn-secondary { background:rgba(255,255,255,0.08); color:var(--text); }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:22px; padding:22px; margin-top:20px; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:14px; margin-top:16px; }
+    .source { background:rgba(0,0,0,0.36); border:1px solid var(--border); border-radius:12px; padding:11px 14px; font-family:ui-monospace,Menlo,monospace; font-size:12px; word-break:break-all; color:#e2e8f0; }
+    .badge { display:inline-block; padding:3px 10px; border-radius:999px; font-size:11.5px; font-weight:600; background:rgba(14,165,233,0.16); border:1px solid rgba(56,189,248,0.35); color:#bae6fd; margin-right:6px; }
+    footer { margin-top:36px; text-align:center; color:var(--muted); font-size:13px; }
+    footer a { color:#38bdf8; text-decoration:none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav class="topbar">
+      <a href="https://parbindersran.github.io/Apps/">← All Apps Hub</a>
+      <div style="display:flex;gap:16px;flex-wrap:wrap;">
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+        <a href="feedback.html">Feedback</a>
+        <a href="https://github.com/Parbindersran/HiResStreamPlayer-Releases">GitHub Repo ↗</a>
+      </div>
+    </nav>
+
+    <section class="hero">
+      <img src="https://raw.githubusercontent.com/Parbindersran/HiResStreamPlayer-Releases/main/assets/app-icon.png" alt="HiRes Stream Player Icon" />
+      <div style="flex:1;min-width:260px;">
+        <div style="margin-bottom:8px;">
+          <span class="badge">iOS / iPadOS 17+</span>
+          <span class="badge" style="background:rgba(16,185,129,0.16);border-color:rgba(52,211,153,0.35);color:#a7f3d0;">v1.0.0 Unsigned IPA</span>
+        </div>
+        <h1>HiRes Stream Player</h1>
+        <p>Lossless FLAC/ALAC/WAV audio &amp; 4K MP4/MKV video streaming player with Liquid Glass UI, 4 themes, 8 app icons, channel filters, scoped search/sort &amp; Wi-Fi/Mobile data stats.</p>
+        <div class="actions">
+          <a class="btn btn-green" href="https://github.com/Parbindersran/HiResStreamPlayer-Releases/releases/latest">⬇ Download Latest .ipa</a>
+          <a class="btn btn-primary" href="altstore://source?url=https://raw.githubusercontent.com/Parbindersran/HiResStreamPlayer-Releases/main/apps.json">⚡ Add to AltStore / SideStore</a>
+          <a class="btn btn-secondary" href="https://github.com/Parbindersran/HiResStreamPlayer-Releases/stargazers">⭐ Star Repo</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2 style="margin:0 0 6px;font-size:16px;">Disclosure — Unofficial Telegram Client</h2>
+      <p style="margin:0;color:var(--muted);font-size:14px;">HiRes Stream Player (<code>com.sran.hiresstreamplayer</code>) is an unofficial Telegram client. It is not affiliated with, endorsed by, or sponsored by Telegram FZ-LLC or Telegram Messenger Inc.</p>
+    </section>
+
+    <section class="card">
+      <h2 style="margin:0 0 10px;font-size:16px;">AltStore / SideStore Source URL</h2>
+      <div class="source">https://raw.githubusercontent.com/Parbindersran/HiResStreamPlayer-Releases/main/apps.json</div>
+      <div class="grid">
+        <div><strong>Lossless Audio</strong><div style="color:var(--muted);font-size:13px;">FLAC, ALAC, WAV &amp; MP3 with quality badges, EQ/DAC route info, lyrics &amp; lock-screen controls.</div></div>
+        <div><strong>4K Video Controls</strong><div style="color:var(--muted);font-size:13px;">Fullscreen landscape toggle, ±10s double-tap skip, brightness/volume swipes, subtitles &amp; resume.</div></div>
+        <div><strong>Data Stats &amp; Channels</strong><div style="color:var(--muted);font-size:13px;">Wi-Fi vs Mobile stats (Day/Week/Month/Year), scoped search, 9 sort options &amp; enable/disable channels.</div></div>
+        <div><strong>Themes, Icons &amp; Privacy</strong><div style="color:var(--muted);font-size:13px;">4 themes, Liquid Glass On/Off, 8 app icons (4 Dark + 4 Simple), Face ID lock &amp; zero analytics.</div></div>
+      </div>
+    </section>
+
+    <footer>
+      Built by <a href="https://github.com/Parbindersran">Parbinder Singh Sran (@Parbindersran)</a> ·
+      <a href="https://x.com/parbindersran">X (@parbindersran)</a> ·
+      <a href="https://github.com/sponsors/Parbindersran">Sponsor ♥</a>
+    </footer>
+  </div>
+</body>
+</html>
