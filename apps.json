@@ -21,6 +21,8 @@
           "date": "2026-12-30",
           "localizedDescription": "v1.0.0 MVP: Telegram Login (Phone/OTP/2FA) + Offline Preview Mode, lossless FLAC/ALAC/WAV/MP3 & 4K MP4/MKV streaming, Now Playing & Mini-Player, Queue/Shuffle/Repeat, Scoped Search + 9 Sort options, Enable/Disable channels, 4 App Themes + Liquid Glass toggle, 8 App Icons (4 Dark + 4 Simple), Wi-Fi & Mobile Data Stats (Day/Week/Month/Year), Download Manager + Wi-Fi Only, Face ID lock, EQ/DAC info, Lyrics, Subtitles, Updates & Developer Info, and App Store-ready Legal & Privacy screens. Unofficial Telegram client.",
           "downloadURL": "https://github.com/Parbindersran/HiResStreamPlayer-Releases/releases/download/v1.0.0/HiResStreamPlayer-v1.0.0.ipa",
+          "size": 2516216,
+          "sha256": "8f7f9d43c1b7b2ca4433b6b910aabd1db6ce0389e4201b832db26a2777c83a97",
           "minOSVersion": "17.0"
         }
       ],
