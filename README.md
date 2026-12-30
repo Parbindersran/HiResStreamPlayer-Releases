@@ -3,8 +3,8 @@
   <h1>HiRes Stream Player — Releases</h1>
   <p><strong>Lossless FLAC/Hi-Res Audio &amp; 4K Video Streaming Player (iOS &amp; iPadOS 17+)</strong></p>
   <p>
-    <a href="https://parbindersran.github.io/HiResStreamPlayer-Releases/">
-      <img src="https://img.shields.io/badge/App%20Page-Download%20IPA-0EA5E9?style=for-the-badge" alt="Download IPA" />
+    <a href="https://github.com/Parbindersran/HiResStreamPlayer-Releases/releases/download/v1.5.1/HiResStreamPlayer-v1.5.1.ipa">
+      <img src="https://img.shields.io/badge/iOS%20%2F%20iPadOS-v1.5.1%20(.ipa)-0EA5E9?style=for-the-badge&logo=apple&logoColor=white" alt="Download v1.5.1 IPA" />
     </a>
     <a href="https://github.com/Parbindersran/HiResStreamPlayer-Releases/releases">
       <img src="https://img.shields.io/github/downloads/Parbindersran/HiResStreamPlayer-Releases/total?style=for-the-badge&color=10B981&label=Downloads" alt="Downloads" />
@@ -16,7 +16,7 @@
   </p>
   <p>
     <a href="https://parbindersran.github.io/HiResStreamPlayer-Releases/"><strong>🌐 Open App Page</strong></a> ·
-    <a href="https://github.com/Parbindersran/HiResStreamPlayer-Releases/releases/latest"><strong>⬇ Latest Unsigned IPA</strong></a> ·
+    <a href="https://github.com/Parbindersran/HiResStreamPlayer-Releases/releases/download/v1.5.1/HiResStreamPlayer-v1.5.1.ipa"><strong>⬇ Direct Download v1.5.1 (.ipa)</strong></a> ·
     <a href="https://parbindersran.github.io/HiResStreamPlayer-Releases/feedback.html"><strong>💬 Bugs &amp; Ideas</strong></a> ·
     <a href="https://parbindersran.github.io/Apps/"><strong>📱 All Apps Hub</strong></a> ·
     <a href="https://x.com/parbindersran"><strong>𝕏 @parbindersran</strong></a>

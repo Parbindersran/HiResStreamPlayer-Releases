@@ -4,75 +4,145 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>HiRes Stream Player — FLAC &amp; 4K (iOS Unsigned IPA)</title>
-  <meta name="description" content="Official releases page for HiRes Stream Player by Parbinder Singh Sran (@Parbindersran). Unsigned IPA for TrollStore, AltStore & SideStore." />
+  <meta name="description" content="Download HiRes Stream Player (.ipa): Lossless FLAC/ALAC/WAV audio &amp; 4K MP4/MKV video streaming player (unofficial Telegram client) by Parbinder Singh Sran (@Parbindersran)." />
+  <link rel="icon" type="image/png" href="https://raw.githubusercontent.com/Parbindersran/HiResStreamPlayer-Releases/main/assets/app-icon.png" />
   <style>
-    :root { --bg:#070b14; --card:rgba(255,255,255,0.06); --border:rgba(255,255,255,0.12); --text:#f1f5f9; --muted:#94a3b8; --accent:#0ea5e9; --green:#10b981; --amber:#f59e0b; }
+    :root { --bg:#070b14; --card:rgba(255,255,255,0.06); --border:rgba(255,255,255,0.12); --text:#f8fafc; --muted:#94a3b8; --accent:#0ea5e9; --accent-2:#22d3ee; --green:#10b981; --amber:#f59e0b; }
+    body.oled { --bg:#000000; --card:rgba(18,19,22,0.92); --border:rgba(255,255,255,0.11); }
     * { box-sizing:border-box; }
-    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text",system-ui,sans-serif; color:var(--text); background:radial-gradient(900px 500px at 15% -10%, rgba(14,165,233,0.24), transparent 60%), radial-gradient(700px 450px at 85% 0%, rgba(16,185,129,0.18), transparent 55%), var(--bg); line-height:1.6; }
-    .wrap { max-width:960px; margin:0 auto; padding:36px 20px 72px; }
-    .topbar { display:flex; justify-content:space-between; align-items:center; gap:14px; flex-wrap:wrap; margin-bottom:24px; }
-    .topbar a { color:var(--muted); text-decoration:none; font-size:14px; }
-    .topbar a:hover { color:var(--text); }
-    .hero { background:var(--card); border:1px solid var(--border); border-radius:26px; padding:28px; backdrop-filter:blur(18px); display:flex; flex-wrap:wrap; gap:20px; align-items:center; }
-    .hero img { width:92px; height:92px; border-radius:22px; box-shadow:0 14px 30px rgba(0,0,0,0.45); }
-    .hero h1 { margin:0 0 6px; font-size:clamp(26px,4vw,34px); }
-    .hero p { margin:0 0 14px; color:var(--muted); max-width:600px; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,sans-serif; color:var(--text); background:radial-gradient(900px 500px at 15% -10%, rgba(14,165,233,0.24), transparent 60%), radial-gradient(700px 450px at 85% 0%, rgba(16,185,129,0.18), transparent 55%), var(--bg); line-height:1.55; transition:background 0.2s ease; }
+    body.oled { background:#000000; }
+    .wrap { max-width:980px; margin:0 auto; padding:40px 20px 72px; }
+    .topbar { display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap; margin-bottom:30px; }
+    .topbar a, .theme-btn { color:var(--muted); text-decoration:none; font-size:14px; font-weight:500; background:none; border:none; cursor:pointer; padding:0; font-family:inherit; }
+    .topbar a:hover, .theme-btn:hover { color:var(--text); }
+    .hero { background:var(--card); border:1px solid var(--border); border-radius:28px; padding:32px; backdrop-filter:blur(18px); display:grid; grid-template-columns:auto 1fr; gap:24px; align-items:center; }
+    @media (max-width:640px) { .hero { grid-template-columns:1fr; text-align:center; padding:24px; } .hero img { margin:0 auto; } .actions, .badges { justify-content:center; } }
+    .hero img { width:104px; height:104px; border-radius:24px; box-shadow:0 18px 40px rgba(0,0,0,0.45); border:1px solid var(--border); }
+    h1 { margin:0 0 8px; font-size:clamp(26px,4vw,35px); letter-spacing:-0.02em; }
+    .subtitle { margin:0 0 16px; color:var(--muted); font-size:15.5px; }
+    .badges { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:20px; }
+    .badge { padding:4px 11px; border-radius:999px; font-size:12.5px; font-weight:600; background:rgba(255,255,255,0.08); border:1px solid var(--border); }
+    .badge.blue { background:rgba(14,165,233,0.16); border-color:rgba(56,189,248,0.35); color:#bae6fd; }
+    .badge.green { background:rgba(16,185,129,0.16); border-color:rgba(52,211,153,0.35); color:#a7f3d0; }
+    .badge.amber { background:rgba(245,158,11,0.16); border-color:rgba(251,191,36,0.35); color:#fde68a; }
     .actions { display:flex; flex-wrap:wrap; gap:10px; }
-    .btn { display:inline-flex; align-items:center; gap:8px; padding:11px 16px; border-radius:13px; font-weight:600; font-size:13.5px; text-decoration:none; border:1px solid var(--border); }
-    .btn-primary { background:linear-gradient(135deg,#0ea5e9,#0284c7); color:#fff; border-color:transparent; }
-    .btn-green { background:linear-gradient(135deg,#10b981,#059669); color:#fff; border-color:transparent; }
+    .btn { display:inline-flex; align-items:center; justify-content:center; gap:8px; padding:12px 18px; border-radius:14px; font-weight:600; font-size:14px; text-decoration:none; cursor:pointer; border:1px solid var(--border); transition:transform 0.12s ease, opacity 0.12s ease; }
+    .btn:hover { transform:translateY(-1px); opacity:0.95; }
+    .btn-primary { background:linear-gradient(135deg,#0ea5e9,#0284c7); color:#fff; border-color:transparent; box-shadow:0 10px 24px rgba(14,165,233,0.3); }
     .btn-secondary { background:rgba(255,255,255,0.08); color:var(--text); }
+    .btn-star { background:linear-gradient(135deg,#f59e0b,#d97706); color:#090d16; border-color:transparent; box-shadow:0 10px 24px rgba(245,158,11,0.28); }
+    .btn-sm { padding:8px 13px; border-radius:11px; font-size:12.5px; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(290px,1fr)); gap:16px; margin-top:22px; }
     .card { background:var(--card); border:1px solid var(--border); border-radius:22px; padding:22px; margin-top:20px; }
-    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:14px; margin-top:16px; }
-    .source { background:rgba(0,0,0,0.36); border:1px solid var(--border); border-radius:12px; padding:11px 14px; font-family:ui-monospace,Menlo,monospace; font-size:12px; word-break:break-all; color:#e2e8f0; }
-    .badge { display:inline-block; padding:3px 10px; border-radius:999px; font-size:11.5px; font-weight:600; background:rgba(14,165,233,0.16); border:1px solid rgba(56,189,248,0.35); color:#bae6fd; margin-right:6px; }
+    .grid .card { margin-top:0; }
+    .card h2 { margin:0 0 10px; font-size:18px; }
+    .card p, .card li { color:var(--muted); font-size:14px; }
+    .card ul { margin:8px 0 0; padding-left:18px; }
+    .card li { margin-bottom:5px; }
+    .meta-table { width:100%; border-collapse:collapse; font-size:13.5px; }
+    .meta-table td { padding:7px 0; border-bottom:1px solid rgba(255,255,255,0.07); }
+    .meta-table td:first-child { color:var(--muted); width:34%; }
+    .meta-table tr:last-child td { border-bottom:none; }
+    .codebox { margin-top:12px; background:rgba(0,0,0,0.38); border:1px solid var(--border); border-radius:12px; padding:11px 14px; font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:12px; word-break:break-all; color:#e2e8f0; }
+    .dl-pill { display:inline-block; padding:2px 9px; border-radius:999px; font-size:12px; font-weight:700; background:rgba(14,165,233,0.18); border:1px solid rgba(56,189,248,0.35); color:#bae6fd; }
     footer { margin-top:36px; text-align:center; color:var(--muted); font-size:13px; }
-    footer a { color:#38bdf8; text-decoration:none; }
+    footer a { color:var(--accent-2); text-decoration:none; }
   </style>
 </head>
 <body>
   <div class="wrap">
     <nav class="topbar">
       <a href="https://parbindersran.github.io/Apps/">← All Apps Hub</a>
-      <div style="display:flex;gap:16px;flex-wrap:wrap;">
+      <div style="display:flex;gap:16px;flex-wrap:wrap;align-items:center;">
+        <button class="theme-btn" id="oledToggle" onclick="toggleOled()">◐ OLED Black: Off</button>
         <a href="privacy.html">Privacy</a>
         <a href="terms.html">Terms</a>
-        <a href="feedback.html">Feedback</a>
-        <a href="https://github.com/Parbindersran/HiResStreamPlayer-Releases">GitHub Repo ↗</a>
+        <a href="feedback.html">💬 Feedback</a>
+        <a href="https://github.com/Parbindersran/HiResStreamPlayer-Releases/releases">GitHub Releases ↗</a>
       </div>
     </nav>
 
     <section class="hero">
       <img src="https://raw.githubusercontent.com/Parbindersran/HiResStreamPlayer-Releases/main/assets/app-icon.png" alt="HiRes Stream Player Icon" />
-      <div style="flex:1;min-width:260px;">
-        <div style="margin-bottom:8px;">
-          <span class="badge">iOS / iPadOS 17+</span>
-          <span class="badge" style="background:rgba(16,185,129,0.16);border-color:rgba(52,211,153,0.35);color:#a7f3d0;">v1.5.1 Unsigned IPA</span>
+      <div>
+        <h1>HiRes Stream Player for iOS &amp; iPadOS</h1>
+        <p class="subtitle">Lossless FLAC/ALAC/WAV audio &amp; 4K MP4/MKV video streaming player with live TDLib 1.8.71 Telegram login, Liquid Glass &amp; OLED Black UI, real Picture-in-Picture, native Files folders, 10 languages &amp; 8 app icons.</p>
+        <div class="badges">
+          <span class="badge blue">iOS / iPadOS v1.5.1 (Build 4)</span>
+          <span class="badge green">21.0 MB Unsigned IPA</span>
+          <span class="badge" id="totalDownloadsBadge">Releases &amp; Sideload</span>
+          <span class="badge amber" id="starsBadge">★ Star on GitHub</span>
+          <span class="badge">100% On-Device Privacy</span>
         </div>
-        <h1>HiRes Stream Player</h1>
-        <p>Lossless FLAC/ALAC/WAV audio &amp; 4K MP4/MKV video streaming player with Liquid Glass UI, 4 themes, 8 app icons, channel filters, scoped search/sort &amp; Wi-Fi/Mobile data stats.</p>
         <div class="actions">
-          <a class="btn btn-green" href="https://github.com/Parbindersran/HiResStreamPlayer-Releases/releases/latest">⬇ Download Latest .ipa</a>
-          <a class="btn btn-primary" href="altstore://source?url=https://raw.githubusercontent.com/Parbindersran/HiResStreamPlayer-Releases/main/apps.json">⚡ Add to AltStore / SideStore</a>
-          <a class="btn btn-secondary" href="https://github.com/Parbindersran/HiResStreamPlayer-Releases/stargazers">⭐ Star Repo</a>
+          <a class="btn btn-primary" href="https://github.com/Parbindersran/HiResStreamPlayer-Releases/releases/download/v1.5.1/HiResStreamPlayer-v1.5.1.ipa">🍎 Download iOS .IPA (v1.5.1)</a>
+          <a class="btn btn-secondary" href="altstore://source?url=https://raw.githubusercontent.com/Parbindersran/HiResStreamPlayer-Releases/main/apps.json">⚡ Add to AltStore / SideStore</a>
+          <a class="btn btn-star" href="https://github.com/Parbindersran/HiResStreamPlayer-Releases/stargazers" target="_blank" rel="noopener">⭐ Star Repo</a>
         </div>
       </div>
     </section>
 
+    <div class="grid">
+      <section class="card">
+        <h2>Latest Release Details — v1.5.1 (Build 4)</h2>
+        <table class="meta-table">
+          <tr><td>Released</td><td>2026-12-31</td></tr>
+          <tr><td>File Name</td><td><code>HiResStreamPlayer-v1.5.1.ipa</code></td></tr>
+          <tr><td>Downloads</td><td><span class="dl-pill" data-tag="v1.5.1">Latest</span></td></tr>
+          <tr><td>Size</td><td>21.0 MB (22,028,861 bytes)</td></tr>
+          <tr><td>Min OS</td><td>iOS / iPadOS 17.0+</td></tr>
+          <tr><td>Bundle ID</td><td><code>com.sran.hiresstreamplayer</code></td></tr>
+          <tr><td>Signing</td><td>Unsigned / Ad-hoc (<code>ldid -S</code>)</td></tr>
+        </table>
+        <div class="codebox">SHA-256: ebd6fce0cb98f19e5ec1b4810285f739f2526ab8632f571308246939cc37f3c3</div>
+      </section>
+
+      <section class="card">
+        <h2>✨ What's New in v1.5.1 (Build 4)</h2>
+        <ul>
+          <li><strong>Live TDLib Auth Updates:</strong> Approving a QR scan or finishing OTP now immediately advances to the <strong>2FA Cloud Password</strong> screen (if enabled) or opens your library.</li>
+          <li><strong>OTP Keyboard Fix:</strong> Full-width tap target over the 5 digit slots, auto-focus number pad, active slot highlight &amp; <strong>Paste</strong> button.</li>
+          <li><strong>2FA Cloud Password:</strong> Appears automatically for accounts with Two-Step Verification, with eye toggle, password hint &amp; keyboard <code>Go</code> submit.</li>
+          <li><strong>Login Privacy Consent:</strong> Tapping <em>Send Verification Code</em> or <em>Sign in with QR Code</em> requires reviewing &amp; tapping <strong>I Agree &amp; Continue</strong>.</li>
+          <li><strong>QR Single-Phone Helper:</strong> Adds <em>Open in Telegram App</em> (<code>tg://</code>) button &amp; live waiting status.</li>
+        </ul>
+      </section>
+    </div>
+
     <section class="card">
-      <h2 style="margin:0 0 6px;font-size:16px;">Disclosure — Unofficial Telegram Client</h2>
-      <p style="margin:0;color:var(--muted);font-size:14px;">HiRes Stream Player (<code>com.sran.hiresstreamplayer</code>) is an unofficial Telegram client. It is not affiliated with, endorsed by, or sponsored by Telegram FZ-LLC or Telegram Messenger Inc.</p>
+      <h2>Disclosure — Unofficial Telegram Client</h2>
+      <p style="margin:0;">HiRes Stream Player (<code>com.sran.hiresstreamplayer</code>) is an <strong>unofficial Telegram client</strong>. It is not affiliated with, endorsed by, or sponsored by Telegram FZ-LLC or Telegram Messenger Inc.</p>
     </section>
 
     <section class="card">
-      <h2 style="margin:0 0 10px;font-size:16px;">AltStore / SideStore Source URL</h2>
-      <div class="source">https://raw.githubusercontent.com/Parbindersran/HiResStreamPlayer-Releases/main/apps.json</div>
-      <div class="grid">
-        <div><strong>Lossless Audio</strong><div style="color:var(--muted);font-size:13px;">FLAC, ALAC, WAV &amp; MP3 with quality badges, EQ/DAC route info, lyrics &amp; lock-screen controls.</div></div>
-        <div><strong>4K Video Controls</strong><div style="color:var(--muted);font-size:13px;">Fullscreen landscape toggle, ±10s double-tap skip, brightness/volume swipes, subtitles &amp; resume.</div></div>
-        <div><strong>Data Stats &amp; Channels</strong><div style="color:var(--muted);font-size:13px;">Wi-Fi vs Mobile stats (Day/Week/Month/Year), scoped search, 9 sort options &amp; enable/disable channels.</div></div>
-        <div><strong>Themes, Icons &amp; Privacy</strong><div style="color:var(--muted);font-size:13px;">4 themes, Liquid Glass On/Off, 8 app icons (4 Dark + 4 Simple), Face ID lock &amp; zero analytics.</div></div>
+      <h2>AltStore / SideStore Source URL</h2>
+      <div class="codebox" id="sourceUrl">https://raw.githubusercontent.com/Parbindersran/HiResStreamPlayer-Releases/main/apps.json</div>
+      <div style="margin-top:10px;display:flex;gap:10px;flex-wrap:wrap;align-items:center;">
+        <button class="btn btn-secondary btn-sm" type="button" onclick="copySource()">Copy Source URL</button>
+        <span id="copyMsg" style="font-size:12.5px;color:#6ee7b7;"></span>
       </div>
+    </section>
+
+    <section class="card">
+      <h2>All Versions &amp; Direct Downloads</h2>
+      <table class="meta-table">
+        <tr>
+          <td><strong>v1.5.1</strong> (Build 4) · 2026-12-31</td>
+          <td>21.0 MB · <span class="dl-pill" data-tag="v1.5.1">0 downloads</span></td>
+          <td style="text-align:right;"><a class="btn btn-primary btn-sm" href="https://github.com/Parbindersran/HiResStreamPlayer-Releases/releases/download/v1.5.1/HiResStreamPlayer-v1.5.1.ipa">⬇ .ipa</a></td>
+        </tr>
+        <tr>
+          <td><strong>v1.5.0</strong> (Build 3) · 2026-12-31</td>
+          <td>21.0 MB · <span class="dl-pill" data-tag="v1.5.0">0 downloads</span></td>
+          <td style="text-align:right;"><a class="btn btn-secondary btn-sm" href="https://github.com/Parbindersran/HiResStreamPlayer-Releases/releases/download/v1.5.0/HiResStreamPlayer-v1.5.0.ipa">⬇ .ipa</a></td>
+        </tr>
+        <tr>
+          <td><strong>v1.0.0</strong> (Build 1) · 2026-12-30</td>
+          <td>2.4 MB · <span class="dl-pill" data-tag="v1.0.0">0 downloads</span></td>
+          <td style="text-align:right;"><a class="btn btn-secondary btn-sm" href="https://github.com/Parbindersran/HiResStreamPlayer-Releases/releases/download/v1.0.0/HiResStreamPlayer-v1.0.0.ipa">⬇ .ipa</a></td>
+        </tr>
+      </table>
     </section>
 
     <footer>
@@ -81,5 +151,44 @@
       <a href="https://github.com/sponsors/Parbindersran">Sponsor ♥</a>
     </footer>
   </div>
+
+  <script>
+    function toggleOled() {
+      const on = document.body.classList.toggle('oled');
+      document.getElementById('oledToggle').textContent = on ? '◐ OLED Black: On' : '◐ OLED Black: Off';
+    }
+    function copySource() {
+      navigator.clipboard.writeText(document.getElementById('sourceUrl').textContent.trim()).then(() => {
+        document.getElementById('copyMsg').textContent = 'Copied source URL!';
+        setTimeout(() => { document.getElementById('copyMsg').textContent = ''; }, 2000);
+      });
+    }
+    (async function loadStats() {
+      try {
+        const [relRes, repoRes] = await Promise.all([
+          fetch('https://api.github.com/repos/Parbindersran/HiResStreamPlayer-Releases/releases'),
+          fetch('https://api.github.com/repos/Parbindersran/HiResStreamPlayer-Releases')
+        ]);
+        if (relRes.ok) {
+          const rels = await relRes.json();
+          let total = 0;
+          rels.forEach(r => {
+            const dl = (r.assets || []).reduce((acc, a) => acc + (a.download_count || 0), 0);
+            total += dl;
+            document.querySelectorAll(`[data-tag="${r.tag_name}"]`).forEach(el => {
+              el.textContent = `${dl.toLocaleString()} download${dl === 1 ? '' : 's'}`;
+            });
+          });
+          document.getElementById('totalDownloadsBadge').textContent = `${total.toLocaleString()} Total Downloads`;
+        }
+        if (repoRes.ok) {
+          const info = await repoRes.json();
+          if (typeof info.stargazers_count === 'number') {
+            document.getElementById('starsBadge').textContent = `★ ${info.stargazers_count} Stars`;
+          }
+        }
+      } catch (_) {}
+    })();
+  </script>
 </body>
 </html>
